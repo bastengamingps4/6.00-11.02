@@ -3,7 +3,6 @@ CACHE MANIFEST
 CACHE:
 index.html
 includes/cat.jpg
-includes/bastengaming.jpg
 includes/script.js
 includes/style.css
 src/payload.bin
